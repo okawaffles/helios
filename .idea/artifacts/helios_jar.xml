@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="helios_jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/helios_jar</output-path>
+    <root id="archive" name="helios_jar.jar">
+      <element id="module-output" name="untitled.main" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+    </root>
+  </artifact>
+</component>

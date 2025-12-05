@@ -1,0 +1,7 @@
+name: Helios
+version: '1.1'
+main: zone.millie.helios.Helios
+api-version: '1.19'
+prefix: millie-helios
+authors: [ meowlliie ]
+description: A plugin which uses the Apollo API to block Lunar Client and suggest Fabulously Optimized.
